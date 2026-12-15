@@ -17,8 +17,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
-      <body className="font-sans">
+    // overflow-x-clip on both html and body stops anything that sticks out sideways from
+    // widening the page on phones (which pushes the fixed navbar's hamburger off-screen).
+    // "clip" is used instead of "hidden" so sticky elements keep working.
+    <html lang="en" className={`${inter.variable} ${playfair.variable} overflow-x-clip`}>
+      <body className="overflow-x-clip font-sans antialiased">
         <Navbar />
         <main>{children}</main>
         <Footer />
