@@ -11,7 +11,7 @@ export default function Page() {
     <>
       <AboutHero />
       <AboutIntro />
-      <AboutStats />
+      {/* <AboutStats /> */}
       <AboutValues />
       <AboutTeam />
       <AboutCTA />

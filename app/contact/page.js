@@ -8,6 +8,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { company, process } from "@/data/site";
+import VisitingCard from "@/components/sections/VisitingCard";
 
 const focus =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5B301]";
@@ -85,7 +86,7 @@ export default function ContactPage() {
           </p>
         </div>
       </section>
-
+<VisitingCard front="/images/front_576px.webp" back="/images/back.png" />
       {/* ---------- Details + form ---------- */}
       <section className="container-x grid gap-10 pb-20 lg:grid-cols-12 lg:gap-12 lg:pb-28">
         <ul className="grid content-start gap-4 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">

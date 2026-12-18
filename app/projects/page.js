@@ -9,6 +9,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { projectCategories, projects, heroStats } from "@/data/site";
+import ProjectAssociations from "@/components/sections/ProjectAssociations";
 
 const focus =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5B301]";
@@ -120,7 +121,7 @@ export default function ProjectsPage() {
           </p>
         </div>
       </section>
-
+<ProjectAssociations />
       {/* ---------- Filter bar (stays under the navbar while you scroll) ---------- */}
       <div className="sticky top-[4.25rem] z-30 border-y border-[#F5B301]/15 bg-[#0B0B0B]/90 backdrop-blur-lg sm:top-[5.25rem]">
         <div className="container-x">

@@ -4,11 +4,15 @@
 export const company = {
   name: "Samra Constructions",
   tagline: "Interior Design · Renovation · Architecture",
-  phone: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
-  whatsappHref: "https://wa.me/919876543210",
-  email: "info@samraconstructions.com",
-  address: "Your office address, City, State, India",
+  phone: "+91 73032 25762",          // still used by other components
+  phoneHref: "tel:+917303225762",
+  phones: [
+    { label: "+91 73032 25762", href: "tel:+917303225762" },
+    { label: "+91 98182 66693", href: "tel:+919818266693" },
+  ],
+  whatsappHref: "https://wa.me/917303225762",
+  email: "samraconstructions@gmail.com",
+  address: "A-3/314, 2nd Floor, Paschim Vihar (Opp. Jwalaheri Petrol Pump), New Delhi - 110063",
 };
 
 export const navLinks = [
@@ -82,10 +86,10 @@ export const aboutPoints = [
 ];
 
 export const aboutStats = [
-  { value: "250+", label: "Projects" },
-  { value: "12+", label: "Years" },
+  { value: "100+", label: "Projects" },
+  { value: "9+", label: "Years" },
   { value: "40+", label: "Team Members" },
-  { value: "15", label: "Cities Served" },
+  { value: "7+", label: "Cities Served" },
 ];
 
 // Put real photos in /public/images and update the `image` paths.
