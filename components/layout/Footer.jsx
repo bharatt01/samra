@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin } from "lucide-react";
@@ -96,10 +97,26 @@ export default function Footer() {
         </div>
       </div>
 
+      {/* Bottom Bar */}
       <div className="border-t border-ink-line">
-        <div className="container-x flex flex-col items-center justify-between gap-2 py-6 text-xs text-cream/50 sm:flex-row">
-          <p>© {year} {company.name}. All rights reserved.</p>
+        <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-xs text-cream/50 sm:flex-row">
+          <p>
+            © {year} {company.name}. All rights reserved.
+          </p>
+
           <p>{company.tagline}</p>
+
+          <p>
+            Designed & Developed by{" "}
+            <a
+              href="https://abhasys.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-gold transition-colors hover:text-cream"
+            >
+              Abhasys
+            </a>
+          </p>
         </div>
       </div>
     </footer>
